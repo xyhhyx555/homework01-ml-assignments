@@ -1,0 +1,35 @@
+﻿# Python / build
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+
+# Envs
+.venv/
+venv/
+env/
+ENV/
+
+# Data / outputs (按需保留)
+data/raw/
+output/
+results_*/
+
+# VS Code
+.vscode/
+
+# LaTeX
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.synctex.gz
+*.fls
+*.fdb_latexmk
